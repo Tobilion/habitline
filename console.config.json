@@ -1,0 +1,9 @@
+{
+  "projectName": "Habitline",
+  "entries": [
+    { "triggers": ["open project", "start habitline", "run locally"], "type": "command", "action": "start index.html" },
+    { "triggers": ["git status", "show changes"], "type": "command", "action": "git status --short" },
+    { "triggers": ["deploy", "push live", "publish changes"], "type": "command", "action": "git push", "risky": true },
+    { "triggers": ["what is the app", "describe project"], "type": "answer", "response": "A habit tracker focused on streaks and a heatmap view." }
+  ]
+}
